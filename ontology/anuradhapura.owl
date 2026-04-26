@@ -1,0 +1,311 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://anuradhapura.lk/onto.owl"
+         xmlns="http://anuradhapura.lk/onto.owl#">
+
+<owl:Ontology rdf:about="http://anuradhapura.lk/onto.owl"/>
+
+<owl:ObjectProperty rdf:about="#ruled">
+  <rdfs:domain rdf:resource="#King"/>
+  <rdfs:range rdf:resource="#City"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#builtTank">
+  <rdfs:domain rdf:resource="#King"/>
+  <rdfs:range rdf:resource="#Reservoir"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#builtDagoba">
+  <rdfs:domain rdf:resource="#King"/>
+  <rdfs:range rdf:resource="#Dagoba"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#builtMonastery">
+  <rdfs:domain rdf:resource="#King"/>
+  <rdfs:range rdf:resource="#Monastery"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#promotedReligion">
+  <rdfs:domain rdf:resource="#HistoricalFigure"/>
+  <rdfs:range rdf:resource="#Religion"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#defeated">
+  <rdfs:range rdf:resource="#HistoricalFigure"/>
+  <rdfs:domain rdf:resource="#King"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#locatedIn">
+  <rdfs:domain rdf:resource="#Place"/>
+  <rdfs:range rdf:resource="#Place"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#partOf">
+  <rdfs:domain rdf:resource="#AdministrativeUnit"/>
+  <rdfs:range rdf:resource="#AdministrativeUnit"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#usedIn">
+  <rdfs:range rdf:resource="#Place"/>
+  <rdfs:domain rdf:resource="#Technology"/>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#associatedWith">
+  <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:ObjectProperty>
+
+<owl:Class rdf:about="#HistoricalFigure">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#King">
+  <rdfs:subClassOf rdf:resource="#HistoricalFigure"/>
+</owl:Class>
+
+<owl:Class rdf:about="#ReligiousFigure">
+  <rdfs:subClassOf rdf:resource="#HistoricalFigure"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Place">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Reservoir">
+  <rdfs:subClassOf rdf:resource="#Place"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Dagoba">
+  <rdfs:subClassOf rdf:resource="#Place"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Monastery">
+  <rdfs:subClassOf rdf:resource="#Place"/>
+</owl:Class>
+
+<owl:Class rdf:about="#City">
+  <rdfs:subClassOf rdf:resource="#Place"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Concept">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Religion">
+  <rdfs:subClassOf rdf:resource="#Concept"/>
+</owl:Class>
+
+<owl:Class rdf:about="#AdministrativeUnit">
+  <rdfs:subClassOf rdf:resource="#Concept"/>
+</owl:Class>
+
+<owl:Class rdf:about="#Technology">
+  <rdfs:subClassOf rdf:resource="#Concept"/>
+</owl:Class>
+
+<owl:Class rdf:about="#TimePeriod">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+</owl:Class>
+
+<owl:NamedIndividual rdf:about="#Anuradhapura">
+  <rdf:type rdf:resource="#City"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Anuradhapura</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">අනුරාධපුරය</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Buddhism">
+  <rdf:type rdf:resource="#Religion"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Buddhism</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">බෞද්ධ ආගම</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Theravada">
+  <rdf:type rdf:resource="#Religion"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Mahayana">
+  <rdf:type rdf:resource="#Religion"/>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Pandukabhaya">
+  <rdf:type rdf:resource="#King"/>
+  <ruled rdf:resource="#Anuradhapura"/>
+  <builtTank rdf:resource="#NuwaraWewa"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pandukabhaya</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">පාණ්ඩුකාභය</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Devanampiyatissa">
+  <rdf:type rdf:resource="#King"/>
+  <ruled rdf:resource="#Anuradhapura"/>
+  <promotedReligion rdf:resource="#Buddhism"/>
+  <builtTank rdf:resource="#TissaWewa"/>
+  <builtDagoba rdf:resource="#Thuparama"/>
+  <builtMonastery rdf:resource="#Mahavihara"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Devanampiyatissa</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">දේවානම්පිය තිස්ස</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Dutugamunu">
+  <rdf:type rdf:resource="#King"/>
+  <builtDagoba rdf:resource="#Mirisavetiya"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dutugamunu</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gamini</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">දුටුගැමුණු</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Vasabha">
+  <rdf:type rdf:resource="#King"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vasabha</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">වසභ</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Mahasena">
+  <rdf:type rdf:resource="#King"/>
+  <promotedReligion rdf:resource="#Mahayana"/>
+  <builtTank rdf:resource="#MinneriyaTank"/>
+  <builtDagoba rdf:resource="#Jetavanarama"/>
+  <builtMonastery rdf:resource="#JetavanaVihara"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mahasena</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">මහාසේන</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Dhatusena">
+  <rdf:type rdf:resource="#King"/>
+  <builtTank rdf:resource="#KalaWewa"/>
+  <associatedWith rdf:resource="#YodaEla"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dhatusena</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ධාතුසේන</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Kasyapa">
+  <rdf:type rdf:resource="#King"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kassapa</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kasyapa</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">කාශ්යප</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Valagamba">
+  <rdf:type rdf:resource="#King"/>
+  <builtDagoba rdf:resource="#AbhayagiriDagoba"/>
+  <builtMonastery rdf:resource="#AbhayagiriVihara"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Valagamba</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vattagamani</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">වළගම්බා</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#MahindaThero">
+  <rdf:type rdf:resource="#ReligiousFigure"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arahat Mahinda</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mahinda</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">මිහිඳු මහ රහතන් වහන්සේ</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#SangamittaTheri">
+  <rdf:type rdf:resource="#ReligiousFigure"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sangamitta</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">සංඝමිත්තා</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#NuwaraWewa">
+  <rdf:type rdf:resource="#Reservoir"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nuwara Wewa</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">නුවර වැව</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#TissaWewa">
+  <rdf:type rdf:resource="#Reservoir"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tissa Wewa</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">තිස්ස වැව</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#MinneriyaTank">
+  <rdf:type rdf:resource="#Reservoir"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minneriya</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minneriya Wewa</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">මිනේරිය ජලාශය</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#KalaWewa">
+  <rdf:type rdf:resource="#Reservoir"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kala Wewa</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">කලා වැව</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Basawakkulama">
+  <rdf:type rdf:resource="#Reservoir"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Abhaya Wewa</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Basawakkulama</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">බසවක්කුලම</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Thuparama">
+  <rdf:type rdf:resource="#Dagoba"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Thuparama</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">තූපාරාමය</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Ruwanwelisaya">
+  <rdf:type rdf:resource="#Dagoba"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mahathupa</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ruwanwelisaya</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">රුවන්වැලිසාය</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Jetavanarama">
+  <rdf:type rdf:resource="#Dagoba"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jetavanarama</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ජේතවනාරාමය</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AbhayagiriDagoba">
+  <rdf:type rdf:resource="#Dagoba"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Abhayagiri</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">අභයගිරිය</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Mirisavetiya">
+  <rdf:type rdf:resource="#Dagoba"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mirisavetiya</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">මිරිසවැටිය</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Mahavihara">
+  <rdf:type rdf:resource="#Monastery"/>
+  <promotedReligion rdf:resource="#Theravada"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mahavihara</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">මහාවිහාරය</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#AbhayagiriVihara">
+  <rdf:type rdf:resource="#Monastery"/>
+  <promotedReligion rdf:resource="#Mahayana"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Abhayagiri Vihara</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">අභයගිරි විහාරය</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#JetavanaVihara">
+  <rdf:type rdf:resource="#Monastery"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jetavana Vihara</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ජේතවන විහාරය</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Bisokotuwa">
+  <rdf:type rdf:resource="#Technology"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bisokotuwa</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">valve pit</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">බිසෝකොටුව</rdfs:label>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#YodaEla">
+  <rdf:type rdf:resource="#Technology"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jaya Ganga</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yoda Ela</rdfs:label>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">යෝධ ඇල</rdfs:label>
+</owl:NamedIndividual>
+
+
+</rdf:RDF>

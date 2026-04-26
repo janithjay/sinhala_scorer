@@ -1,0 +1,3 @@
+[server]
+# Avoid optional module discovery warnings from deep dependency trees.
+fileWatcherType = "none"

@@ -1,31 +1,18 @@
-Irrigation and Water Management - Anuradhapura Period
+වාරිමාර්ග සහ ජල කළමනාකරණය - අනුරාධපුර යුගය
 
-The ancient hydraulic civilization of Anuradhapura represents one of the most sophisticated water management systems of the ancient world. The Sinhala kings developed an intricate network of reservoirs (wewas), canals (elas), and sluice gates (bisokotuwa) that transformed the dry zone into a productive agricultural region.
+අනුරාධපුර යුගයේ පැවති හයිඩ්‍රොලික් ශිෂ්ටාචාරය (Hydraulic civilization) පැරණි ලෝකයේ වඩාත්ම දියුණු ජල කළමනාකරණ පද්ධතියක් නියෝජනය කරයි. සිංහල රජවරුන් විසින් වියළි කලාපය සාරවත් කෘෂිකාර්මික ප්‍රදේශයක් බවට පත් කිරීම සඳහා ජලාශ (වැව්), ඇළ මාර්ග සහ බිසෝකොටුව වැනි තාක්ෂණයන්ගෙන් සමන්විත සංකීර්ණ ජාලයක් නිර්මාණය කරන ලදී.
 
-MAJOR RESERVOIRS (WEWAS):
-- Nuwara Wewa: Built by King Pandukabhaya (380 BCE), one of the oldest reservoirs in Sri Lanka covering 1,240 acres
-- Tissa Wewa: Built by King Devanampiyatissa (247 BCE), located south of Anuradhapura
-- Basawakkulama (Abhaya Wewa): Among the oldest existing reservoirs, built around 4th century BCE
-- Minneriya Wewa: Built by King Mahasena (276-303 CE), covering 4,670 acres, one of the largest ancient tanks
-- Kaudulla Tank: Part of the tank cascade system in the Minneriya area
-- Nachchaduwa Wewa: Large reservoir in the Anuradhapura district
+ප්‍රධාන ජලාශ (වැව්):
+- නුවර වැව: පණ්ඩුකාභය රජු විසින් ඉදිකරන ලද පැරණිතම වැවකි.
+- තිස්ස වැව: දේවානම්පියතිස්ස රජු විසින් අනුරාධපුරයට දකුණින් ඉදිකරන ලදී.
+- බසවක්කුලම (අභය වැව): ක්‍රි.පූ. 4 වන සියවසේදී පමණ ඉදිකළ පැරණිතම වැවකි.
+- මින්නේරිය වැව: මහාසේන රජු විසින් ඉදිකරන ලද විශාලතම පැරණි වැවකි.
+- කලා වැව: ධාතුසේන රජු විසින් ඉදිකරන ලද දැවැන්ත ජලාශයකි.
 
-THE BISOKOTUWA TECHNOLOGY:
-The bisokotuwa (valve pit) was a revolutionary invention of ancient Sinhala engineers. It is a stone-lined underground chamber connected to the base of the reservoir wall, which allowed precise control of water release. The valve pit prevented erosion at the outlet and enabled farmers to regulate water flow to their fields. This technology was unique to ancient Sri Lanka and has no parallel in the ancient world.
+බිසෝකොටුව තාක්ෂණය:
+බිසෝකොටුව යනු පැරණි සිංහල ඉංජිනේරුවන්ගේ සුවිශේෂී නව නිපැයුමකි. මෙය ජලාශයේ බැම්මට සම්බන්ධ කර ඇති භූගත ගල් කුටියක් වන අතර, එමගින් ජලය මුදා හැරීමේ පීඩනය පාලනය කිරීමට හැකි විය. මේ හරහා බැම්ම ඛාදනය වීම වැළැක්වූ අතර ජලය නිකුත් කිරීම මනාව පාලනය කිරීමට ගොවීන්ට හැකි විය.
 
-CANAL SYSTEMS:
-- Yoda Ela (Jayaganga): The giant canal built by King Dhatusena (460-478 CE), running 54 miles (87 km) from the Kala Wewa to Anuradhapura. It had a gradient of just 6 inches per mile -- a remarkable engineering achievement.
-- Ela system: A network of smaller canals branching from main reservoirs to paddy fields
-- Village tanks (kulu wewa): Thousands of small tanks serving individual villages
+ඇළ මාර්ග පද්ධති:
+- යෝධ ඇළ (ජය ගංගා): ධාතුසේන රජු විසින් කලා වැවේ සිට අනුරාධපුරය දක්වා ඉදිකරන ලද සැතපුම් 54 ක් දිගැති ඇළ මාර්ගයකි. මෙහි සැතපුමකට අඟල් 6 ක ඉතා සියුම් බැවුමක් පවත්වා ගැනීම විශ්මිත ඉංජිනේරු හාස්කමකි.
 
-CASCADE SYSTEM:
-Ancient engineers designed a cascade system where overflow from one tank fed into the next. This meant water was never wasted -- it flowed from tank to tank, serving multiple villages along the way. The cascades also managed floodwater and prevented erosion.
-
-KINGS WHO BUILT MAJOR WORKS:
-- Vasabha (67-111 CE): Built 11 tanks and 12 canals
-- Mahasena (276-303 CE): Built 16 major tanks including Minneriya
-- Dhatusena (460-478 CE): Built Kala Wewa and the Yoda Ela canal
-- Parakramabahu I (1153-1186 CE): Restored and expanded the entire irrigation network
-
-AGRICULTURAL IMPACT:
-The irrigation network transformed the dry zone into Sri Lanka's rice bowl. Paddy (rice) was the staple crop, and the tank-canal system enabled two growing seasons per year. The surplus food production supported large urban populations, allowed specialization of labor, and funded monumental building projects like the great dagobas.
+මෙම වාරි පද්ධතිය හරහා වී වගාව දියුණු වූ අතර, වසරකට කන්න දෙකක් වගා කිරීමෙන් රට ස්වයංපෝෂිත විය. මෙම කෘෂිකාර්මික දියුණුව මගින් දැවැන්ත දාගැබ් නිර්මාණය කිරීමට අවශ්‍ය ආර්ථික ශක්තියද රටට ලැබුණි.

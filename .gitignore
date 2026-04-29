@@ -1,24 +1,46 @@
-# Python cache and bytecode
+# Python bytecode and caches
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
+.mypy_cache/
+.pytest_cache/
 
 # Virtual environments
 .venv/
 venv/
+ENV/
+env/
+.pyenv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
 
 # Streamlit
-.streamlit/secrets.toml
+.streamlit/
 
 # Local databases and generated runtime artifacts
 chroma_store/
 *.sqlite3
 
-# Logs
+# Logs and local data
 *.log
+*.sqlite
+*.db
 
 # OS/editor files
 .DS_Store
 Thumbs.db
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# Local files not part of production
+NLP-CW-II.pdf
+
+# Notebook metadata
+.ipynb_checkpoints/

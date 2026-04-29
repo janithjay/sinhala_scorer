@@ -7,7 +7,7 @@ AI-powered Streamlit application to score Sinhala open-ended answers for Anuradh
 - RAG with ChromaDB + sentence-transformers
 - Ontology validation with owlready2 (OWL)
 - Multi-agent pipeline (Retrieval, Ontology, Scoring, Explanation, Orchestrator)
-- OLLAMA local inference with Gemma3
+- OLLAMA local inference with Gemma4:e4b
 
 ## Project Structure
 - app.py: Streamlit app
@@ -22,7 +22,7 @@ AI-powered Streamlit application to score Sinhala open-ended answers for Anuradh
 ## Prerequisites
 - Python 3.10+
 - OLLAMA installed
-- Gemma3 model pulled locally
+- Gemma4:e4b model pulled locally
 
 ## Setup (First Time)
 1. Create virtual environment:
@@ -34,7 +34,7 @@ AI-powered Streamlit application to score Sinhala open-ended answers for Anuradh
 4. Run one-time setup:
    - `python setup.py`
 5. Pull model once:
-   - `ollama pull gemma3`
+   - `ollama pull Gemma4:e4b`
 
 ## Run
 1. Start OLLAMA in one terminal:
@@ -57,7 +57,7 @@ Expected behavior:
   - Ensure `ollama serve` is running.
   - Check model availability using `ollama list`.
 - Model not found:
-  - Run `ollama pull gemma3`.
+  - Run `ollama pull gemma4:e4b`.
 - Slow first scoring call:
   - First request loads model into memory; later requests are faster.
 - Streamlit launcher path error on Windows:

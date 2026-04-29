@@ -2,7 +2,7 @@
 import requests
 
 OLLAMA_BASE = "http://localhost:11434"
-DEFAULT_OLLAMA_MODEL = "gemma3:latest"
+DEFAULT_OLLAMA_MODEL = "gemma4:e4b"
 
 
 def check_ollama_running() -> bool:

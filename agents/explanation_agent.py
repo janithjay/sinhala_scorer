@@ -42,8 +42,8 @@ class ExplanationAgent:
         onto_note = ""
         if entity_list:
             onto_note = (
-                f"Ontology verification confirmed {len(entity_list)} historical "
-                f"entities: **{', '.join(entity_list[:6])}**."
+                f"ඓතිහාසික ස්ථාන සහ පුද්ගලයින් {len(entity_list)} ක් හඳුනාගන්නා ලදී: "
+                f"**{', '.join(entity_list[:6])}**."
             )
 
         sources = list({d.get("source", "unknown") for d in retrieved_docs})
@@ -75,13 +75,13 @@ class ExplanationAgent:
 
     def _grade(self, total: int) -> str:
         if total >= 18:
-            return "A+ (Distinction)"
+            return "A+ (විශිෂ්ට සාමාර්ථය)"
         if total >= 16:
-            return "A (Excellent)"
+            return "A (ඉතා හොඳයි)"
         if total >= 14:
-            return "B (Good)"
+            return "B (හොඳයි)"
         if total >= 10:
-            return "C (Average)"
+            return "C (සාමාන්‍යයි)"
         if total >= 6:
-            return "D (Below Average)"
-        return "F (Fail)"
+            return "D (දුර්වලයි)"
+        return "F (අසමත්)"

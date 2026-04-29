@@ -1,0 +1,420 @@
+{
+  "summary": {
+    "total": 10,
+    "passed": 4,
+    "failed": 6,
+    "accuracy": "40.0%"
+  },
+  "results": [
+    {
+      "test_id": "Q2_CORRECT_STRONG",
+      "question_id": "Q2",
+      "expected_range": "16-19",
+      "actual_score": 4,
+      "percentage": 20,
+      "grade": "F (Fail)",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "ප්‍රධාන ජලාශ (Major reservoirs)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ඇළ මාර්ග ක්‍රමය (Canal network)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "රජවරුන්ගේ දායකත්වය (Kings' contribution)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "කෘෂිකාර්මික බලපෑම (Agricultural impact)",
+          "awarded": 4,
+          "max": 4,
+          "percentage": 100
+        },
+        {
+          "criterion": "ඉංජිනේරු දෙනුමන (Engineering innovation)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        }
+      ]
+    },
+    {
+      "test_id": "Q2_CORRECT_MODERATE",
+      "question_id": "Q2",
+      "expected_range": "8-11",
+      "actual_score": 0,
+      "percentage": 0,
+      "grade": "F (Fail)",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "ප්‍රධාන ජලාශ (Major reservoirs)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ඇළ මාර්ග ක්‍රමය (Canal network)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "රජවරුන්ගේ දායකත්වය (Kings' contribution)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "කෘෂිකාර්මික බලපෑම (Agricultural impact)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ඉංජිනේරු දෙනුමන (Engineering innovation)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        }
+      ]
+    },
+    {
+      "test_id": "Q2_WRONG_NEGATED",
+      "question_id": "Q2",
+      "expected_range": "0-1",
+      "actual_score": 0,
+      "percentage": 0,
+      "grade": "F (Fail)",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "ප්‍රධාන ජලාශ (Major reservoirs)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ඇළ මාර්ග ක්‍රමය (Canal network)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "රජවරුන්ගේ දායකත්වය (Kings' contribution)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "කෘෂිකාර්මික බලපෑම (Agricultural impact)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ඉංජිනේරු දෙනුමන (Engineering innovation)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        }
+      ]
+    },
+    {
+      "test_id": "Q2_WRONG_PARTIAL",
+      "question_id": "Q2",
+      "expected_range": "2-6",
+      "actual_score": 0,
+      "percentage": 0,
+      "grade": "F (Fail)",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "ප්‍රධාන ජලාශ (Major reservoirs)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ඇළ මාර්ග ක්‍රමය (Canal network)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "රජවරුන්ගේ දායකත්වය (Kings' contribution)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "කෘෂිකාර්මික බලපෑම (Agricultural impact)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ඉංජිනේරු දෙනුමන (Engineering innovation)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        }
+      ]
+    },
+    {
+      "test_id": "Q4_CORRECT_STRONG",
+      "question_id": "Q4",
+      "expected_range": "16-19",
+      "actual_score": 0,
+      "percentage": 0,
+      "grade": "F (Fail)",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "රාජකීය ව්‍යුහය (Royal structure)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ප්‍රාදේශීය පරිපාලනය (Regional administration)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ප්‍රකට රජවරු (Notable rulers)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "සේනාව හා ආරක්ෂාව (Military and defense)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "නීතිය හා සාධාරණ (Justice system)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        }
+      ]
+    },
+    {
+      "test_id": "Q4_WRONG_COMPLETE_FICTION",
+      "question_id": "Q4",
+      "expected_range": "0-1",
+      "actual_score": 0,
+      "percentage": 0,
+      "grade": "F (Fail)",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "රාජකීය ව්‍යුහය (Royal structure)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ප්‍රාදේශීය පරිපාලනය (Regional administration)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ප්‍රකට රජවරු (Notable rulers)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "සේනාව හා ආරක්ෂාව (Military and defense)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "නීතිය හා සාධාරණ (Justice system)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        }
+      ]
+    },
+    {
+      "test_id": "Q1_WRONG_OFFTOPIC",
+      "question_id": "Q1",
+      "expected_range": "0-2",
+      "actual_score": 0,
+      "percentage": 0,
+      "grade": "F (Fail)",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "භූගෝලීය වැදගත්කම (Geographical significance)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "දේශපාලනික ව්‍යුහය (Political structure)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "බෞද්ධ සංස්කෘතිය (Buddhist culture)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ඓතිහාසික කාලය (Historical period)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "උරුම වටිනාකම (Heritage value)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        }
+      ]
+    },
+    {
+      "test_id": "Q1_WRONG_KEYWORDS_ONLY",
+      "question_id": "Q1",
+      "expected_range": "0-2",
+      "actual_score": 0,
+      "percentage": 0,
+      "grade": "F (Fail)",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "භූගෝලීය වැදගත්කම (Geographical significance)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "දේශපාලනික ව්‍යුහය (Political structure)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "බෞද්ධ සංස්කෘතිය (Buddhist culture)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ඓතිහාසික කාලය (Historical period)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "උරුම වටිනාකම (Heritage value)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        }
+      ]
+    },
+    {
+      "test_id": "Q3_CORRECT_MODERATE",
+      "question_id": "Q3",
+      "expected_range": "8-11",
+      "actual_score": 0,
+      "percentage": 0,
+      "grade": "F (Fail)",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "බෞද්ධ ආගමේ ව්‍යාප්තිය (Spread of Buddhism)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ප්‍රධාන ස්ථූප (Major stupas)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "භික්ෂු ආරාම (Monasteries)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "සමාජ වෙනස්කම් (Social changes)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "ශ්‍රී මහා බෝධිය (Sri Maha Bodhi)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        }
+      ]
+    },
+    {
+      "test_id": "Q5_CORRECT_STRONG",
+      "question_id": "Q5",
+      "expected_range": "16-19",
+      "actual_score": 9,
+      "percentage": 45,
+      "grade": "D (Below Average)",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "සමාජ ස්ථර (Social structure)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        },
+        {
+          "criterion": "වෙළඳාම (Trade)",
+          "awarded": 3,
+          "max": 4,
+          "percentage": 75
+        },
+        {
+          "criterion": "කෘෂිකාර්මය (Agriculture)",
+          "awarded": 3,
+          "max": 4,
+          "percentage": 75
+        },
+        {
+          "criterion": "ශිල්ප කර්මාන්ත (Crafts and industry)",
+          "awarded": 3,
+          "max": 4,
+          "percentage": 75
+        },
+        {
+          "criterion": "ජීවන රටාව (Way of life)",
+          "awarded": 0,
+          "max": 4,
+          "percentage": 0
+        }
+      ]
+    }
+  ]
+}

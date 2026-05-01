@@ -31,8 +31,9 @@ AI-powered Streamlit application to score Sinhala open-ended answers for Anuradh
    - Windows PowerShell: `.\.venv\Scripts\Activate.ps1`
 3. Install dependencies:
    - `python -m pip install -r requirements.txt`
-4. Run one-time setup:
+4. **IMPORTANT: Run setup with internet connection first:**
    - `python setup.py`
+   - This downloads the embedding model and builds the knowledge base
 5. Pull model once:
    - `ollama pull Gemma4:e4b`
 

@@ -9,7 +9,8 @@ import os
 import chromadb
 from sentence_transformers import SentenceTransformer
 
-MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+REMOTE_MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+LOCAL_MODEL_DIR = os.path.join(os.path.dirname(__file__), "model", "paraphrase-multilingual-MiniLM-L12-v2")
 CHROMA_PATH = os.path.join(os.path.dirname(__file__), "..", "chroma_store")
 KB_PATH = os.path.join(os.path.dirname(__file__), "knowledge_base")
 COLLECTION_NAME = "anuradhapura_kb"
@@ -22,9 +23,42 @@ def get_model():
     global _model
     if _model is None:
         print("[RAG] Loading embedding model...")
-        _model = SentenceTransformer(MODEL_NAME)
-        print("[RAG] Model loaded.")
+        try:
+            if os.path.isdir(LOCAL_MODEL_DIR):
+                _model = SentenceTransformer(LOCAL_MODEL_DIR, local_files_only=True)
+            else:
+                _model = SentenceTransformer(REMOTE_MODEL_NAME, local_files_only=True)
+            print("[RAG] Model loaded.")
+        except Exception as e:
+            msg = str(e)
+            if (
+                "Unrecognized processing class" in msg
+                or "Cannot send a request, as the client has been closed" in msg
+                or "getaddrinfo failed" in msg
+                or "No such file or directory" in msg
+                or "Unable to find model" in msg
+                or "Could not locate" in msg
+            ):
+                raise RuntimeError(
+                    "Embedding model is not available offline. Run 'python setup.py' with internet connection first, "
+                    "then run the app again."
+                ) from e
+            raise
     return _model
+
+
+def prepare_local_model():
+    """Download and save the embedding model locally for offline use."""
+    if os.path.isdir(LOCAL_MODEL_DIR):
+        print(f"[RAG] Local model already exists at {LOCAL_MODEL_DIR}")
+        return LOCAL_MODEL_DIR
+
+    print("[RAG] Downloading embedding model for offline use...")
+    model = SentenceTransformer(REMOTE_MODEL_NAME)
+    os.makedirs(LOCAL_MODEL_DIR, exist_ok=True)
+    model.save(LOCAL_MODEL_DIR)
+    print(f"[RAG] Embedding model saved locally at {LOCAL_MODEL_DIR}")
+    return LOCAL_MODEL_DIR
 
 
 def get_collection():
@@ -93,7 +127,12 @@ def retrieve(query: str, n_results: int = 4) -> list:
     Embed the query and retrieve top-n relevant passages.
     Returns a list of text dicts.
     """
-    model = get_model()
+    try:
+        model = get_model()
+    except RuntimeError as e:
+        print(f"[RAG] WARNING: {e}")
+        return []
+
     collection = get_collection()
 
     query_embedding = model.encode(query).tolist()

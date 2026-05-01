@@ -16,7 +16,15 @@ class RetrievalAgent:
         Combines question and answer as a joint query for retrieval.
         Returns list of retrieved passage dicts.
         """
-        combined_query = f"{question_text} {student_answer}"
-        results = retrieve(combined_query, n_results=self.n_results)
-        print(f"[RetrievalAgent] Retrieved {len(results)} passages.")
-        return results
+        try:
+            combined_query = f"{question_text} {student_answer}"
+            results = retrieve(combined_query, n_results=self.n_results)
+            print(f"[RetrievalAgent] Retrieved {len(results)} passages.")
+            return results
+        except RuntimeError as e:
+            msg = str(e)
+            if "Embedding model is not cached" in msg or "Embedding model is not available offline" in msg:
+                print("[RetrievalAgent] WARNING: Retrieval skipped - model unavailable offline. Scoring without retrieved context.")
+                return []
+            else:
+                raise
